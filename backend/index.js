@@ -26,6 +26,7 @@ mongoose
     })
     .then(() => console.log("✅ MongoDB connected successfully"))
     .catch((err) => console.error("❌ MongoDB connection failed:", err.message));
+//MONGO_URI=mongodb+srv://abhisheksaxena505_db_user:rU8NEC2vmsqBrz19@cluster0.gpo0ema.mongodb.net/quizApp
 
 // ----------------------------
 // Variables
@@ -123,3 +124,4 @@ const PORT = process.env.PORT || 5000;
 server.listen(PORT, () =>
     console.log(`🚀 Server running on http://localhost:${PORT}`)
 );
+
